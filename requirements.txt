@@ -1,0 +1,12 @@
+langgraph
+langchain
+langchain-google-genai
+langchain-anthropic
+langchain-openai
+langchain-mcp-adapters
+mcp
+psycopg[binary]
+fastembed
+python-dotenv
+streamlit
+pytest
